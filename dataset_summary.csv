@@ -1,0 +1,6 @@
+metric,value
+sessions,102
+participants,19
+core_predictors,24
+reference_score_below_50,47
+reference_score_at_least_50,55
